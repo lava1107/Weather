@@ -1,0 +1,181 @@
+/* ---------- Base Styles ---------- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #67e8f9, #f472b6);
+  transition: background 0.5s;
+  color: #1e293b;
+}
+
+.app-container {
+  text-align: center;
+  background: rgba(255,255,255,0.95);
+  padding: 30px 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 400px;
+}
+
+/* ---------- Heading ---------- */
+h1 {
+  font-size: 2rem;
+  background: linear-gradient(90deg, #f472b6, #38bdf8, #34d399);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 25px;
+}
+
+/* ---------- Search Box ---------- */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-size: 1rem;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  border-radius: 15px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.search-box button:hover {
+  transform: scale(1.05);
+  background: #7c3aed;
+}
+
+/* ---------- Weather Card ---------- */
+.weather-card {
+  background: linear-gradient(135deg, #fef9c3, #a7f3d0);
+  border-radius: 25px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  animation: fadeIn 0.6s ease;
+}
+
+.weather-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.weather-icon {
+  font-size: 3rem;
+  animation: float 2s infinite ease-in-out;
+}
+
+.weather-temp {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.weather-desc {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.weather-details p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+/* ---------- Forecast ---------- */
+.forecast {
+  margin-top: 15px;
+}
+
+.forecast-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.forecast-card {
+  background: #fef9c3;
+  padding: 10px;
+  border-radius: 15px;
+  width: 30%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ---------- Controls ---------- */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.controls button {
+  padding: 10px 15px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: #f472b6;
+  color: white;
+  transition: all 0.2s;
+}
+
+.controls button:hover {
+  transform: scale(1.05);
+  background: #ec4899;
+}
+
+/* ---------- Animations ---------- */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(15px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Dark Theme ---------- */
+body.dark {
+  background: linear-gradient(135deg, #1e3a8a, #9333ea);
+  color: #f8fafc;
+}
+
+body.dark .app-container {
+  background: rgba(30,41,59,0.95);
+}
+
+body.dark .weather-card,
+body.dark .forecast-card {
+  background: linear-gradient(135deg, #1e40af, #8b5cf6);
+  color: white;
+}
+
+body.dark .search-box input {
+  background: #374151;
+  color: white;
+}
+
+body.dark .search-box button,
+body.dark .controls button {
+  background: #8b5cf6;
+}

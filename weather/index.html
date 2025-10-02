@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Wizard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>🌤 Weather Wizard</h1>
+
+    <!-- Search Section -->
+    <div class="search-box">
+      <input type="text" id="city-input" placeholder="Enter city...">
+      <button id="search-btn">Search 🔍</button>
+    </div>
+
+    <!-- Weather Display Card -->
+    <div id="weather-card" class="weather-card hidden">
+      <div class="weather-top">
+        <div id="weather-icon" class="weather-icon">☀️</div>
+        <h2 id="city-name">City Name</h2>
+      </div>
+      <div class="weather-temp" id="temperature">25°C</div>
+      <div class="weather-desc" id="description">Clear Sky</div>
+      <div class="weather-details">
+        <p>💧 <span id="humidity">55%</span> Humidity</p>
+        <p>💨 <span id="wind">10 km/h</span> Wind</p>
+      </div>
+    </div>
+
+    <!-- Forecast Section -->
+    <div id="forecast" class="forecast hidden">
+      <h3>Next 3 Days</h3>
+      <div class="forecast-cards">
+        <!-- Forecast cards will be added here -->
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="theme-toggle">🌙 Dark Mode</button>
+      <button id="clear-btn">🗑 Clear</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
